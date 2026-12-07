@@ -19,12 +19,12 @@ A beginner-friendly Data Science project that explores a sample student performa
 ## Project structure
 ```text
 student_performance_analysis/
-├── data/
-│   └── student_performance.csv
-├── outputs/                  # Created after running the program
-├── main.py
-├── requirements.txt
-└── README.md
+data/
+  student_performance.csv
+ outputs/                  
+ main.py
+ requirements.txt
+README.md
 ```
 
 ## Requirements
