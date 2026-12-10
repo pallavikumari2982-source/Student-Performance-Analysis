@@ -74,4 +74,4 @@ The program creates an `outputs` folder containing charts, a cleaned CSV file an
 - Try a machine-learning model after learning model evaluation
 
 ## Author
-Add your name here.
+Kumari Priya 
